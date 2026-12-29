@@ -1,0 +1,10 @@
+age = int(input("Enter your age: "))
+is_student = input("Are you a student? (yes/no): ").lower()
+
+if age < 18:
+    print("Ticket price: ₹100 (Child discount)")
+else:
+    if is_student == "yes":
+        print("Ticket price: ₹150 (Student discount)")
+    else:
+        print("Ticket price: ₹250 (Regular price)")
